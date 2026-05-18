@@ -1,0 +1,6 @@
+{
+  "name": "Video Pinner",
+  "description": "Upload a video, preview it, and pin it to your screen with a floating control panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
